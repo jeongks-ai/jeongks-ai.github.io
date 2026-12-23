@@ -2,10 +2,10 @@
 
 선배시민 스마트폰·AI 강사 정경숙의 홈페이지입니다.
 
-- 홈페이지 주소: https://jeongks-ai.netlify.app
-- 예비 주소: https://jeongks-ai.github.io
+- 홈페이지 주소: https://jbss.kr (가비아에서 1년마다 연장, 만기 2027-12-23)
+- 예비 주소: https://jeongks-ai.netlify.app , https://jeongks-ai.github.io
 
-여기 깃허브에서 고치면 두 주소에 모두 자동으로 반영됩니다.
+여기 깃허브에서 고치면 세 주소에 모두 자동으로 반영됩니다.
 
 ## 무엇이 어디에 있나요
 

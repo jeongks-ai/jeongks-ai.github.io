@@ -139,7 +139,7 @@ footer b{color:#fff;font-size:1.2rem}
 footer p{margin:4px 0}
 /* tab bar */
 .tab{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--deep);border-top:3px solid var(--gold);padding-bottom:env(safe-area-inset-bottom)}
-.tab ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr)}
+.tab ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr)}
 .tab a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:64px;padding:6px 2px;color:#fff;text-decoration:none;font-weight:800;font-size:.9rem;line-height:1.25;text-align:center}
 .tab svg{width:26px;height:26px;fill:var(--gold)}
 .tab a:active{background:var(--deep2)}
@@ -303,13 +303,13 @@ dialog#lb{overflow:hidden;inset:0;margin:0;width:100vw;height:100dvh;max-width:1
 <div class="wrap">
 <a class="brand" href="#top" aria-label="정경숙 홈으로"><span class="mark"><i class="ico ico1"></i></span><span><b>정경숙</b><small>선배시민 스마트폰·AI 강사</small></span></a>
 <nav class="nav" aria-label="주요 메뉴"><ul>
-<li><a href="#who">어떤 분께</a></li><li><a href="#learn">배울 내용</a></li><li><a href="#practice">실습 보기</a></li><li><a href="#intro">자기소개</a></li><li><a href="#about">강사 소개</a></li><li><a href="#works">활동·작품</a></li>
+<li><a href="#who">어떤 분께</a></li><li><a href="#learn">배울 내용</a></li><li><a href="#practice">실습 보기</a></li><li><a href="#intro">자기소개</a></li><li><a href="#about">강사 소개</a></li><li><a href="#works">활동·작품</a></li><li><a href="/choir/">중창단</a></li>
 </ul></nav>
 <button class="bigbtn" id="bigtext" type="button" aria-pressed="false" hidden>큰 글씨<span class="st">꺼짐</span></button>
 <a class="ask" href="#contact">강의 문의</a>
 </div>
 </header>
-<nav class="myspace" aria-label="개인 작업실"><div class="wrap"><span><svg width="17" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="10" width="14" height="10" rx="2"/><path d="M6 10V7a4 4 0 1 1 8 0v3M10 13v4"/></svg> 본인 전용</span><a href="/admin/">관리자</a><a href="/admin/?view=works">제작물 게시판</a><a href="/admin/library/">나의 서재</a></div></nav>
+<nav class="myspace" aria-label="개인 작업실"><div class="wrap"><span><svg width="17" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="10" width="14" height="10" rx="2"/><path d="M6 10V7a4 4 0 1 1 8 0v3M10 13v4"/></svg> 본인 전용</span><a href="/admin/">관리자</a><a href="/admin/?view=works">제작물 게시판</a><a href="/admin/library/">나의 서재</a><a href="/admin/choir/">중창단 관리</a></div></nav>
 <main id="main" tabindex="-1">
 <section class="hero" id="top" aria-label="첫 화면">
 <div class="bgcubes" aria-hidden="true"><div class="cw cubeC" style="--s:74px;"><div class="cube"><i class="f1"></i><i class="f2"></i><i class="f3"></i><i class="f4"></i><i class="f5"></i><i class="f6"></i></div></div><div class="cw cubeD" style="--s:46px;"><div class="cube"><i class="f1"></i><i class="f2"></i><i class="f3"></i><i class="f4"></i><i class="f5"></i><i class="f6"></i></div></div></div>
@@ -452,6 +452,8 @@ dialog#lb{overflow:hidden;inset:0;margin:0;width:100vw;height:100dvh;max-width:1
 <p class="kick">WORKS</p>
 <h2 class="h" id="wk-h">활동과 작품</h2>
 <p class="sub">정경숙 선생님이 직접 만들고 나눈 영상과 이미지입니다. 이미지는 누르면 크게 볼 수 있어요.</p>
+<h3 class="wg" id="choir">세이바 시니어 중창단</h3>
+<a class="gcard" href="/choir/"><img src="choir/hero.jpg" alt="악보를 들고 함께 노래하는 시니어들의 수채화 삽화" loading="lazy"><span class="gt"><b>세이바 시니어 중창단</b><span>서로의 목소리에 귀를 기울이고 한마음으로 노래합니다. 활동 사진과 노래, 일정과 소식을 볼 수 있어요.</span><span class="gb">중창단 만나기</span></span></a>
 <h3 class="wg" id="booklet">소책자</h3>
 <a class="gcard" href="/senior-citizen/"><img src="senior-citizen/card.jpg" width="1120" height="630" alt="선배시민 소책자 표지. 분홍 안경을 쓴 선배시민이 여러 세대 이웃과 함께 걷는 그림" loading="lazy"><span class="gt"><b>선배시민, 나는 무엇을 할 수 있을까?</b><span>선배시민의 뜻과 충북·청주 이야기, 할 수 있는 일곱 가지 역할, 12주 공부 노트를 담은 20쪽 소책자예요. PDF로 받아 인쇄할 수도 있어요.</span><span class="gb">소책자 읽기</span></span></a>
 <h3 class="wg" id="golf">게임</h3>
@@ -492,6 +494,7 @@ dialog#lb{overflow:hidden;inset:0;margin:0;width:100vw;height:100dvh;max-width:1
 <li><a href="#learn"><i class="ico ico1"></i>수업</a></li>
 <li><a href="#practice"><i class="ico ico2"></i>실습</a></li>
 <li><a href="#about"><i class="ico ico4"></i>소개</a></li>
+<li><a href="/choir/"><svg viewBox="0 0 24 24" style="width:32px;height:32px" aria-hidden="true"><path d="M9 4.5v10.1A3.6 3.6 0 1 0 11 18V9l8-2v5.6A3.6 3.6 0 1 0 21 16V2z"/></svg>중창단</a></li>
 <li><a href="#contact"><i class="ico ico5"></i>문의</a></li>
 </ul></nav>
 <script>

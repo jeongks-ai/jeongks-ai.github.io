@@ -284,7 +284,23 @@ dialog#lb{overflow:hidden;inset:0;margin:0;width:100vw;height:100dvh;max-width:1
 .iph{height:auto}
 .gcard+.gcard{margin-top:18px}
 </style>
-<style>.myspace{background:#edf3fb;color:#173969;border-bottom:1px solid #d6e1f2}.myspace .wrap{display:flex;align-items:center;justify-content:flex-end;gap:6px;min-height:52px}.myspace span{display:flex;align-items:center;gap:6px;color:#485e7b;font-size:15px;margin-right:12px}.myspace a{display:inline-flex;align-items:center;justify-content:center;padding:6px 14px;min-height:44px;font-size:17px;border-radius:10px;text-decoration:none}.myspace a:hover,.myspace a:focus-visible{background:#fff;text-decoration:underline}@media(max-width:650px){.myspace span{display:none}.myspace .wrap{justify-content:space-evenly;gap:0}.myspace a{padding:6px 4px;font-size:clamp(14px,4vw,17px)}}@media(min-width:960px){.nav ul{gap:0}.nav a{white-space:nowrap;padding:0 9px;font-size:1rem}header .bigbtn,header .ask{white-space:nowrap}}@media(min-width:960px) and (max-width:1330px){.nav a{padding:0 6px;font-size:.94rem}}</style></head>
+<style>.myspace{background:#edf3fb;color:#173969;border-bottom:1px solid #d6e1f2}.myspace .wrap{display:flex;align-items:center;justify-content:flex-end;gap:6px;min-height:52px}.myspace span{display:flex;align-items:center;gap:6px;color:#485e7b;font-size:15px;margin-right:12px}.myspace a{display:inline-flex;align-items:center;justify-content:center;padding:6px 14px;min-height:44px;font-size:17px;border-radius:10px;text-decoration:none}.myspace a:hover,.myspace a:focus-visible{background:#fff;text-decoration:underline}@media(max-width:650px){.myspace span{display:none}.myspace .wrap{justify-content:space-evenly;gap:0}.myspace a{padding:6px 4px;font-size:clamp(14px,4vw,17px)}}@media(min-width:960px){.nav ul{gap:0}.nav a{white-space:nowrap;padding:0 9px;font-size:1rem}header .bigbtn,header .ask{white-space:nowrap}}@media(min-width:960px) and (max-width:1330px){.nav a{padding:0 6px;font-size:.94rem}}</style><style>/* ===== 첫 화면 정리 (2026-12-29): 떠다니는 장식 없이 사진과 한마디만 ===== */
+.hero{padding:28px 0 36px}.hero::before,.hero::after{content:none}
+.hero .wrap{gap:22px}
+.where{margin:0 0 10px;font-weight:800;font-size:1.05rem;line-height:1.4;color:#cfdcf2}
+.hero h1{margin-bottom:14px}.hero .lead{margin:0}
+.hero-pic{margin:0 auto;width:100%;max-width:420px;background:#fff;border-radius:24px;overflow:hidden;color:var(--ink)}
+.hero-pic img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 0}
+.hero-pic figcaption{padding:14px 20px 16px;border-top:4px solid var(--gold);text-align:center}
+.hero-pic b{display:block;font-size:1.35rem;line-height:1.3;color:var(--deep)}
+.hero-pic span{display:block;font-size:1rem;line-height:1.5;color:#3d4e4c}
+.btn.ghost{color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.hero .cta{width:100%}
+.menu{margin-top:0;padding-top:32px}.menu h2{color:var(--deep);text-shadow:none;font-size:1.5rem}
+@media(max-width:959px){.hero-pic img{aspect-ratio:5/4}.hero .cta{margin:0 auto}}
+@media(min-width:960px){.hero{padding:52px 0 56px}.hero .wrap{grid-template-columns:1.1fr .9fr;grid-template-rows:1fr auto auto 1fr;column-gap:56px;row-gap:28px}.hero-txt{grid-column:1;grid-row:2}.hero .cta{grid-column:1;grid-row:3;max-width:560px}.hero-pic{grid-column:2;grid-row:1/-1;margin-right:0}.menu{padding-top:40px}}
+@media(min-width:960px) and (max-width:1100px){html.big .brand small{display:none}html.big .nav a{padding:0 4px;font-size:.84rem}}@media(max-width:350px){html.big .top .wrap{gap:4px;padding-left:8px;padding-right:8px}html.big .mark{display:none}html.big .bigbtn{padding:0 8px;font-size:.84rem}html.big .ask{padding:0 10px;font-size:.86rem}}
+</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
 <symbol id="i-people" viewBox="0 0 48 48"><circle cx="17" cy="17" r="7"/><circle cx="33" cy="19" r="6"/><path d="M4 41c1-9 6-13 13-13s12 4 13 13z"/><path d="M28 41c.5-6 3-10 8-10 5 0 8 4 8 10z" opacity=".75"/></symbol>
@@ -312,30 +328,19 @@ dialog#lb{overflow:hidden;inset:0;margin:0;width:100vw;height:100dvh;max-width:1
 <nav class="myspace" aria-label="개인 작업실"><div class="wrap"><span><svg width="17" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="10" width="14" height="10" rx="2"/><path d="M6 10V7a4 4 0 1 1 8 0v3M10 13v4"/></svg> 본인 전용</span><a href="/admin/">관리자</a><a href="/admin/?view=works">제작물 게시판</a><a href="/admin/library/">나의 서재</a><a href="/admin/choir/">중창단 관리</a></div></nav>
 <main id="main" tabindex="-1">
 <section class="hero" id="top" aria-label="첫 화면">
-<div class="bgcubes" aria-hidden="true"><div class="cw cubeC" style="--s:74px;"><div class="cube"><i class="f1"></i><i class="f2"></i><i class="f3"></i><i class="f4"></i><i class="f5"></i><i class="f6"></i></div></div><div class="cw cubeD" style="--s:46px;"><div class="cube"><i class="f1"></i><i class="f2"></i><i class="f3"></i><i class="f4"></i><i class="f5"></i><i class="f6"></i></div></div></div>
-<span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
 <div class="wrap">
-<div>
-<p class="pill">충북 청주 · 스마트폰·AI 교육</p>
+<div class="hero-txt">
+<p class="where">충북 청주 · 스마트폰·AI 교육</p>
 <h1><span>배움에는 나이가 없어요,</span><span><em>천천히 함께</em> 배워요</span></h1>
 <p class="lead">사회복지 현장에서 사람을 돌본 마음으로, 스마트폰과 인공지능을 어르신 눈높이에 맞춰 곁에서 알려 드립니다.</p>
+</div>
+<figure class="hero-pic">
+<img src="images/profile-main-800.webp" srcset="images/profile-main-480.webp 480w, images/profile-main-800.webp 800w" sizes="(min-width:960px) 420px, (min-width:460px) 420px, 92vw" width="800" height="800" fetchpriority="high" alt="정경숙 강사 프로필 사진: 안경을 쓰고 밝게 웃는 단정한 모습">
+<figcaption><b>정경숙 강사</b><span>사회복지·노인복지 현장 경험</span></figcaption>
+</figure>
 <div class="cta">
-<a class="btn gold" href="#contact"><span>기관·단체 강의 문의</span><span aria-hidden="true">→</span></a>
-<a class="btn line" href="#contact"><span>개인·소모임 수업 문의</span><span aria-hidden="true">→</span></a>
-</div>
-<button class="still" id="stillbtn" type="button" aria-pressed="false" hidden>움직임 멈추기</button>
-</div>
-<div class="stage">
-<div class="bob">
-<div class="card-hero" data-tilt>
-<img class="photo" src="images/profile-main.jpg" width="840" height="840" alt="정경숙 강사 프로필 사진: 안경을 쓰고 밝게 웃는 단정한 모습">
-<div class="nametag"><div><b>정경숙 강사</b><span>스마트폰·AI 교육 · 충북 청주<br>사회복지·노인복지 현장 경험</span></div></div>
-
-</div>
-<div class="phone3d" aria-hidden="true"><i class="ico ph-img"></i></div>
-<i class="fico fA ico ico9" aria-hidden="true"></i><i class="fico fB ico ico3" aria-hidden="true"></i><i class="fico fC ico ico7" aria-hidden="true"></i>
-
-</div>
+<a class="btn gold" href="#contact"><span>강의 문의하기</span><span aria-hidden="true">→</span></a>
+<a class="btn ghost" href="#learn"><span>배울 내용 보기</span><span aria-hidden="true">→</span></a>
 </div>
 </div>
 </section>
@@ -367,7 +372,6 @@ dialog#lb{overflow:hidden;inset:0;margin:0;width:100vw;height:100dvh;max-width:1
 <p class="kick">LEARN</p>
 <h2 class="h" id="learn-h">이런 내용을 함께 배워요</h2>
 <p class="note">다룰 수 있는 주제를 소개한 것입니다. 개설된 강의와 일정은 문의 뒤에 안내합니다.</p>
-<div class="cubebar" aria-hidden="true"><div class="cw cubeL" style="--s:92px"><div class="cube"><i class="f1">스마트폰</i><i class="f2">인공지능</i><i class="f3">디지털 안전</i><i class="f4">블로그</i><i class="f5">사진</i><i class="f6">카카오톡</i></div></div></div>
 <div class="rows">
 <article class="row r1"><span class="ic"><i class="ico ico10"></i></span><div><h3>스마트폰 기본</h3><p>매일 쓰는 기능을 내 손으로 직접 해 봅니다.</p><ul><li>갤럭시 기본 사용</li><li>카카오톡</li><li>사진</li><li>키오스크</li></ul></div></article>
 <article class="row r2"><span class="ic"><i class="ico ico9"></i></span><div><h3>인공지능 첫걸음</h3><p>어렵지 않게 물어보고, 답을 내 것으로 만듭니다.</p><ul><li>ChatGPT</li><li>Gemini</li><li>글쓰기 도움</li><li>이미지 아이디어</li></ul></div></article>
@@ -507,7 +511,7 @@ var sb=d.getElementById('stillbtn');
 function show(){[].forEach.call(d.querySelectorAll('.rv'),function(e){e.classList.add('in')});}
 function setStill(on){r.classList.toggle('still-on',on);if(sb){sb.setAttribute('aria-pressed',on?'true':'false');sb.textContent=on?'움직임 다시 켜기':'움직임 멈추기';}if(on)show();}
 if(sb){sb.hidden=false;sb.addEventListener('click',function(){setStill(!r.classList.contains('still-on'));});}
-var sel='.menu li,.who article,.rows .row,.after div,.steps .step,.quote,.blogcard,.call article,.acc details,.blk .h,.blk .sub,.note,.status,.wg,.ib';
+var sel='.who article,.rows .row,.after div,.steps .step,.quote,.blogcard,.call article,.acc details,.blk .h,.blk .sub,.note,.status,.wg,.ib';
 var items=[].slice.call(d.querySelectorAll(sel));items.forEach(function(e,i){e.classList.add('rv');e.style.setProperty('--d',((i%4)*70)+'ms');});
 if(reduce||!('IntersectionObserver' in window)){show();}else{var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});items.forEach(function(e){io.observe(e);});}
 if(reduce)setStill(true);

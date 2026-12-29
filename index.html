@@ -307,6 +307,13 @@ dialog#lb{overflow:hidden;inset:0;margin:0;width:100vw;height:100dvh;max-width:1
 .hero .btn.gold{background:#a51c55;color:#fff}.hero .btn.ghost{background:#fff;color:#a51c55;box-shadow:inset 0 0 0 2px #a51c55}
 .hero-pic{box-shadow:0 8px 24px rgba(90,40,50,.18)}.hero-pic figcaption{border-top-color:#e58aa8}
 @media(max-width:959px){.hero{background-size:auto 640px;background-position:85% bottom}.hero::before{background:linear-gradient(180deg,rgba(254,246,228,1) 40%,rgba(254,246,228,0) 78%)}.hero::after{content:"";animation:none;border-radius:0;left:auto;bottom:auto;top:0;right:0;width:112px;height:130px;background:url(images/hero-flowers.webp) right top/auto 300px no-repeat;-webkit-mask-image:linear-gradient(to left,#000 75%,transparent);mask-image:linear-gradient(to left,#000 75%,transparent)}}
+/* 본인 전용 메뉴: 맨 아래 */
+footer .myspace{margin-top:24px;background:none;color:#d6e0f2;border:0;border-top:1px solid rgba(255,255,255,.18);padding-top:14px}
+footer .myspace .wrap{justify-content:flex-start;flex-wrap:wrap;gap:2px 6px}
+footer .myspace span{display:flex;color:#b9c8e2;font-size:1rem;margin-right:8px}
+footer .myspace a{padding:6px 12px;font-size:1rem;color:#fff}
+footer .myspace a:hover,footer .myspace a:focus-visible{background:rgba(255,255,255,.14)}
+@media(max-width:650px){footer .myspace span{width:100%;margin:0 0 2px}footer .myspace .wrap{justify-content:flex-start}footer .myspace a{padding:6px 12px 6px 0;margin-right:8px;font-size:1rem}}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -332,7 +339,6 @@ dialog#lb{overflow:hidden;inset:0;margin:0;width:100vw;height:100dvh;max-width:1
 <a class="ask" href="#contact">강의 문의</a>
 </div>
 </header>
-<nav class="myspace" aria-label="개인 작업실"><div class="wrap"><span><svg width="17" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="10" width="14" height="10" rx="2"/><path d="M6 10V7a4 4 0 1 1 8 0v3M10 13v4"/></svg> 본인 전용</span><a href="/admin/">관리자</a><a href="/admin/?view=works">제작물 게시판</a><a href="/admin/library/">나의 서재</a><a href="/admin/choir/">중창단 관리</a></div></nav>
 <main id="main" tabindex="-1">
 <section class="hero" id="top" aria-label="첫 화면">
 <div class="wrap">
@@ -498,6 +504,7 @@ dialog#lb{overflow:hidden;inset:0;margin:0;width:100vw;height:100dvh;max-width:1
 <p><a href="https://blog.naver.com/haha__hoho___" target="_blank" rel="noopener noreferrer" style="color:#fff;font-weight:700">블로그</a> · <a href="https://www.youtube.com/channel/UCBt7hyA-RhPClGgPoey_kVA" target="_blank" rel="noopener noreferrer" style="color:#fff;font-weight:700">유튜브 큰언니</a></p>
 
 </div>
+<nav class="myspace" aria-label="개인 작업실"><div class="wrap"><span><svg width="17" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="10" width="14" height="10" rx="2"/><path d="M6 10V7a4 4 0 1 1 8 0v3M10 13v4"/></svg> 본인 전용</span><a href="/admin/">관리자</a><a href="/admin/?view=works">제작물 게시판</a><a href="/admin/library/">나의 서재</a><a href="/admin/choir/">중창단 관리</a></div></nav>
 </footer>
 <dialog id="lb" aria-label="이미지 크게 보기"><div class="lbin"><img id="lbimg" alt=""><p id="lbcap"></p><button type="button" id="lbclose" class="lbx">닫기 ✕</button></div></dialog>
 <nav class="tab" aria-label="하단 메뉴"><ul>
